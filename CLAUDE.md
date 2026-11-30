@@ -29,26 +29,6 @@ A Shopware 6 plugin that enables duplication of full category subtrees via right
 
 > **Note:** Das Plugin verwendet `Component.override()`, das in Shopware 6.8 deprecated wird. Migration zur Composition API wird dann erforderlich.
 
-## Project Structure
-
-```
-src/
-├── iMidiCategoryDuplicator.php              # Plugin bootstrap class
-├── Core/Framework/Api/Controller/
-│   └── CloneCategoryController.php          # API controller (94 lines)
-└── Resources/
-    ├── config/
-    │   ├── routes.xml                       # API route definitions
-    │   ├── services.xml                     # Dependency injection
-    │   └── config.xml                       # Plugin settings UI
-    ├── app/administration/src/
-    │   ├── main.js                          # Admin module entry
-    │   └── module/sw-category/.../
-    │       └── sw-category-tree-override/   # Vue.js override
-    └── public/administration/js/
-        └── i-midi-category-duplicator.js    # Compiled bundle
-```
-
 ## Key Components
 
 ### CloneCategoryController.php
@@ -103,14 +83,6 @@ After modifications, rebuild SEO URL indices at `/admin#/sw/settings/cache/index
 1. **Positioning** (`CloneCategoryController.php:76`): Cloned category may not appear at expected position
 2. **Translation** (`CloneCategoryController.php:80`): " - Copy" suffix is hardcoded, not translatable
 3. **SEO URLs**: Not generated for copied categories (manual rebuild required)
-
-## Local Documentation
-
-Detailed documentation is available in `.claude/docs/`:
-- `architecture.md` - Plugin architecture and flow diagrams
-- `api.md` - API endpoint documentation
-- `configuration.md` - Configuration options
-- `known-issues.md` - Known problems and workarounds
 
 ## Dependencies
 
