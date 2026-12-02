@@ -1,0 +1,23 @@
+{
+  "base": "/bundles/imidicategoryduplicator/administration/",
+  "entryPoints": {
+    "i-midi-category-duplicator": {
+      "css": [],
+      "dynamic": [],
+      "js": [
+        "/bundles/imidicategoryduplicator/administration/assets/i-midi-category-duplicator-DkSOp8WB.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}
