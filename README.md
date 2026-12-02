@@ -29,12 +29,12 @@ bin/console plugin:install -a iMidiCategoryDuplicator
 
 ## Configuration
 
-Navigate to **Settings > Extensions > iMidiCategoryDuplicator** to configure:
+Navigate to **Extensions > My extensions > iMidiCategoryDuplicator > Configure**:
 
 | Setting | Description |
 |---------|-------------|
-| Clone Product Categories | Also assign products from the original category to the cloned category |
-| Clone Custom Fields | Copy custom field values to the cloned categories |
+| Clone product category association | Products assigned to the original category are also assigned to the cloned category |
+| Clone category custom fields association | Cloned categories keep the custom fields of the original category |
 
 ## Known Limitations
 
