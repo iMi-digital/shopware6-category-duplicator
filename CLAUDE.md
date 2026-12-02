@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Shopware 6 plugin (`iMidiCategoryDuplicator`) that duplicates a category including its full subtree via the admin category tree context menu. Supports Shopware 6.6–6.7. See README.md for usage, configuration and known limitations.
+Shopware 6 plugin (`iMidiCategoryDuplicator`) that duplicates a category including its full subtree via the admin category tree context menu. Supports Shopware 6.7. See README.md for usage, configuration and known limitations.
 
 ## Key Components
 
@@ -12,5 +12,5 @@ Shopware 6 plugin (`iMidiCategoryDuplicator`) that duplicates a category includi
 Build admin JS from the Shopware root with `bin/build-administration.sh`.
 
 Notes:
-- Avoid `async/await` in admin JS (no `regeneratorRuntime` in 6.6 builds); use Promise chains.
+- The built admin bundle (Vite) in `src/Resources/public/administration/` is committed; rebuild it after JS/Twig changes.
 - `Component.override()` will be deprecated in Shopware 6.8.

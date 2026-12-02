@@ -17,7 +17,8 @@ bin/console plugin:install -a iMidiCategoryDuplicator
 | Plugin Version | Shopware Version |
 |----------------|------------------|
 | 2.x | 6.4.x |
-| 3.x | 6.6.x - 6.7.x |
+| 3.x | 6.6.x |
+| 4.x | 6.7.x |
 
 ## How To Use
 
